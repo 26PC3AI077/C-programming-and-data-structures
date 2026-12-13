@@ -1,2 +1,5 @@
-# C-programming-and-data-structures
-My c programming and data structures and implementation 
+#include<stdio.h>
+int main(){
+printf("Hello world!");
+return 0 ;
+}
